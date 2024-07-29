@@ -17,7 +17,7 @@
 ## Seção 02 - EVENT STORMING
 
 Na abordagem utilizando o ```EVENT STORMING``` para trazer ideias e um pouco mais de contexto para a solução do problema
-do [delivery](./docs/contexto/delivery-tech-challenge-fiap.md), podemos apresentar alguns contextos abordados durante
+do [delivery](https://github.com/pricardoti/architecture-software-tech-challenge-fiap/wiki/Fase-01-%E2%80%90-Tech-Challenge-%E2%80%90-Problema), podemos apresentar alguns contextos abordados durante
 essa seção, sendo eles:
 
 <details>
