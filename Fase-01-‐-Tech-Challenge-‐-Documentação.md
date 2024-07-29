@@ -14,49 +14,11 @@
 | RM354692  | Paulo Ricardo Gonçalves dos Santos               | [Enviar E-mail](mailto:pricardo.ti@gmail.com)                |
 | RM356150  | Tarcisio Dantas de Andrade                       | [Enviar E-mail](mailto:tarcisiodantas_deandrade@hotmail.com) |
 
-## Seção 02 - EVENT STORMING
+## Seção 02 - Informações Tech Challenge Fase 01
 
-Na abordagem utilizando o ```EVENT STORMING``` para trazer ideias e um pouco mais de contexto para a solução do problema
-do [delivery](https://github.com/pricardoti/architecture-software-tech-challenge-fiap/wiki/Fase-01-%E2%80%90-Tech-Challenge-%E2%80%90-Problema), podemos apresentar alguns contextos abordados durante
-essa seção, sendo eles:
+No Notion, você pode encontrar mais informações sobre a Fase 01 do Tech Challenge e seus tópicos pertinentes no link abaixo:
 
-<details>
-<summary>  <b>Etapa 00 - Legendas e Linguagem Ubíqua</b> </summary>
-
-![Legendas](docs/images/etapa-00_legendas.svg)
-![Linguagem Ubíqua](docs/images/etapa-00_linguagem-ubiqua.svg)
-
-</details>
-
-<details>
-<summary>  <b>Etapa 01 - Brainstorm</b> </summary>
-
-![Brainstorm](docs/images/etapa-01_brainstorm.svg)
-
-</details>
-
-<details>
-<summary>  <b>Etapa 02 - Eventos e Pontos de Atenção do Fluxo</b> </summary>
-
-![Eventos e Pontos de Atenção](docs/images/etapa-02_eventos-e-pontos-de-atencao.svg)
-
-</details>
-
-<details>
-<summary>  <b>Etapa 03 - Versão Final dos Eventos</b> </summary>
-
-![Versão Final dos Eventos](docs/images/etapa-03_versao-final-eventos.svg)
-
-</details>
-
-<details>
-<summary>  <b>Etapa 04 - Versão Final dos Agregados e Contextos Delimitados</b> </summary>
-
-![Versão Final dos Agregados e Contextos Delimitados](docs/images/etapa-04_versao-final-agregados-e-contextos-delimitados.svg)
-
-</details>
-
-> Para maiores informações, o acesso para visualização no **[Miro](https://encurtador.com.br/1XQOW)**
+[FIAP - Tech Challenge](https://nicholas-mateus.notion.site/Fase-01-Tech-Challenge-d12c4d9ffcb64b55913235c761e2576b)
 
 ## Seção 03 - INFORMAÇÕES SOBRE O PROJETO
 
@@ -142,8 +104,6 @@ http://localhost:8080/swagger-ui/index.html
  
  
 ## Collection Postman / Insomnia
-
-Para baixar a collection da [API Delivery](./docs/collections/DeliveryAPI.postman_collection_v1.json)
 
 Para acesar e baixar a collection no [Postman](https://documenter.getpostman.com/view/9810786/2sA3QwbVKY) 
 
